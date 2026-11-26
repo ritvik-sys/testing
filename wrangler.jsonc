@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "address-vault-local",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "address-vault-local",
+      "database_id": "local-address-vault"
+    }
+  ]
+}

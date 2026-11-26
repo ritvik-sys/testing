@@ -14,6 +14,20 @@ A private full-stack address book with cookie-based login and Cloudflare D1 stor
 
 The production database schema is in `drizzle/0000_initial.sql`.
 
+## Run locally
+
+Install the local development dependency, initialize the local D1 database, then
+start the application:
+
+```bash
+npm install
+npm run db:migrate
+npm run dev
+```
+
+Open the local URL printed by Wrangler (normally `http://localhost:8787`). The
+local D1 data is stored under `.wrangler/` and is separate from production.
+
 Use this starter for a static microsite, click counter, or simple internal UI whose state is browser-scoped. It has no dependencies and needs no install.
 
 Edit `worker/index.js`, then publish through the Sites hosting workflow with this starter's build and validation in `commands`.
